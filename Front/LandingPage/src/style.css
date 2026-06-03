@@ -117,6 +117,113 @@ section{
     box-shadow: 0px 3px 10px black;
     }
 
+    .s5{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .formulario{
+        background-color: rgba(35, 88, 21, 0.295);
+        color:rgb(43, 134, 81);
+        box-shadow: 0px 3px 10px black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding: 20px;
+        border-radius: 10px;
+        gap: 10px;
+    }
+
+    .formulario label{
+        width: 100%;
+        margin-bottom: -10px;
+        padding-left: 10px;
+    }
+
+    .formulario input{
+        padding: 10px;
+        border: none;
+        background: transparent;
+        color: white;
+        border-bottom: 2px solid white;
+        width: 100%;
+    }
+
+    input:focus{
+        outline:none;
+        color: green;
+        border-bottom: 2px solid rgb(43, 134, 81);
+    }
+
+    textarea{
+        max-width: 200px;
+        min-width: 250px;
+        min-height: 150px;
+        max-height: 150px;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        border: 2px solid white;
+        background: transparent;
+        color: white;
+    }
+
+    textarea:focus{
+        outline: none;
+        color: rgb(43, 134, 81);
+    }
+
+    button{
+        border:none;
+        border-radius: 5px;
+        border: 2px solid white;
+        padding: 10px;
+        background: transparent;
+        color: white;
+        transition: all 200ms linear;
+        width: 100%;
+    }
+
+    button:hover{
+        background: white;
+        color: black;
+        cursor: pointer;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .s3{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 50px;
+        padding: 100px;
+
+    }
+
+    .card{
+        background-color: rgba(128, 128, 128, 0.281);
+        color: black;
+        font-size: 20px;
+        width: 235px;
+        height: 500px;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0px 3px 10px black;
+    }
+    .card img{
+        width: 100%;
+        height: auto;
+    }
+
+    .textCard{
+        padding: 20px;
+    }
 footer{
     display: flex;
     align-items: center;
@@ -139,6 +246,8 @@ footer a img:hover {
     cursor: pointer;
     transform: scale(1.1) translateY(-5px);
 }
+
+
 @media (width <= 800px){
     nav{
         height: 80px;
