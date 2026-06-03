@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <span class="navItem" onclick="navTo('s1')">
+            <img src="../icons/home.png" alt="Home">
+            <p class="navWords">Home</p>
+
+        </span>
+        <span class="navItem" onclick="navTo('s2')">
+            <img src="../icons/banner.png" alt="banner">
+            <p class="navWords">Banner</p>
+           
+        </span>
+        <span class="navItem" onclick="navTo('s3')">
+            <img src="../icons/Cards.png" alt="Products">
+            <p class="navWords">Cards</p>
+
+        </span>
+        <span class="navItem" onclick="navTo('s4')">
+            <img src="../icons/youtube.png" alt="Video">
+            <p class="navWords">Video</p>
+
+        </span>
+        <span class="navItem" onclick="navTo('s5')">
+            <img src="../icons/telephone-symbol-button.png" alt="Contato">
+            <p class="navWords">Contato</p>
+        </span>
+    </nav>
+    <main>
+        <section id="s1" class="s1">
+            <h1>Titulo do Banner</h1>
+            <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea ad corrupti fugiat
+        </section>
+        <section id="s3" class="s3">
+            <div class="card">
+                <img src="../images/1.jpg" alt="">
+                <div class="textCard">
+                    <h4>Titulo</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam dolorum erro</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/2.avif" alt="">
+                <div class="textCard">
+                    <h4>Titulo</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam dolorum erro</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/3.jpg" alt="">
+                <div class="textCard">
+                    <h4>Titulo</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam dolorum erro</p>
+                </div>
+            </div>
+
+            
+        </section>
+        
+        <section id="s4" class="s4">
+            <iframe class="Video" src="https://www.youtube.com/embed/9pPip7zdxyk?si=7RvhlbPH4YPGuMMC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+        <section id="s5" class="s5">
+            <div class="formulario">
+                <label for="nome">Digite seu nome:</label>
+                <input type="text" id="nome" placeholder="Insira seu nome">
+                <label for="assunto">Assunto</label>
+                <textarea id="assunto" placeholder="Insira sua mensagem"></textarea>
+                <button onclick="enviar()">ENVIAR</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <a href="https://facebook.com" target="_blank">
+            <img width="40px" src="../icons/facebook.png" alt="facebook">
+        </a>
+                <a href="https://Instagram.com" target="_blank">
+            <img width="40px" src="../icons/Instagram.jpg" alt="Instagram">
+        </a>
+                <a href="https://Linkedin.com" target="_blank">
+            <img width="40px" src="../icons/linkedin.png" alt="Linkedin">
+        </a>
+                <a href="https://githhub.com" target="_blank">
+            <img width="40px" src="../icons/GITHUB.png" alt="githhub">
+        </a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
